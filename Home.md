@@ -1,0 +1,2 @@
+Welcome to the cuddly-funicular wiki!
+Hello and welcome we here are here to establish wellness of all and equality of all between one another the beginning 😀 of together wholeness and the end of war to be blind and now can see one another
